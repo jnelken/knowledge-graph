@@ -2,6 +2,8 @@
 
 A React/TypeScript application for creating and visualizing knowledge graphs from interview transcripts and other textual content. Built with Next.js, D3.js, and Emotion for styling.
 
+Where this is heading (a self-organizing second brain that triages Tana notes) is in [PRODUCT.md](PRODUCT.md).
+
 ## Architecture Philosophy: LLM-Friendly Design
 
 This codebase is designed with **LLM discoverability** as a core principle. Every file, function, and directory is named and organized so that an AI assistant can quickly locate existing functionality without needing to read through every file.
