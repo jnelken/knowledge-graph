@@ -2,7 +2,7 @@
 
 A React/TypeScript application for creating and visualizing knowledge graphs from interview transcripts and other textual content. Built with Next.js, D3.js, and Emotion for styling.
 
-Where this is heading (a self-organizing second brain that triages Tana notes) is in [PRODUCT.md](PRODUCT.md).
+Where this is heading (a self-organizing second brain that triages Tana notes) is in [PRODUCT.md](PRODUCT.md), and the build order is in [ROADMAP.md](ROADMAP.md).
 
 ## Architecture Philosophy: LLM-Friendly Design
 

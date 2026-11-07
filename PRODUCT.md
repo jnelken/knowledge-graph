@@ -36,7 +36,7 @@ There will be more types. See open question 1.
 **An agent that auto-tags tasks in natural-language notes.** One type, done well, before anything else.
 
 - **Input:** notes from Tana, either today's calendar node or a replayed date range.
-- **Output:** each note that contains a task gets a task supertag, plus a due date when the note states one. Every other note is left alone.
+- **Output:** each note that contains a task gets your existing `#to-do` supertag, plus a due date when the note states one. Every other note is left alone.
 - **Never:** edits note text, deletes nodes, or checks tasks off.
 - **Every action is logged,** so any run can be reviewed and undone.
 - **How it's judged:** replay real Tana history against a hand-labeled sample of notes. Count both kinds of failure: tasks it missed, and notes it tagged that weren't tasks.
@@ -134,5 +134,6 @@ Today is {{date}}. Here's what came in:
 
 ## Where the details live
 
+- `ROADMAP.md` has the build order, with scope and file paths for each item.
 - `README.md` explains the graph viewer's architecture and has a guide to its helper functions.
 - `AGENTS.md` has the code conventions for anyone changing this repo.
