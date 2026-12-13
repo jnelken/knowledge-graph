@@ -41,6 +41,3 @@ yarn-error.log*
 next-env.d.ts
 
 .claude/
-
-# Per-repo open-item tracking (pick-up / close-out)
-/.in-progress/
