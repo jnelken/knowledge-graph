@@ -26,7 +26,7 @@ The graph viewer is shipped. It has a D3 force graph, a tree drill-down at `/tre
 
 ### 1. Task-tagging POC
 
-**Status:** In progress in an attended session (Jake + Claude). Not built yet. Needs the Tana desktop app and a model API key.
+**Status:** Not built. Planned for an attended session (Jake + Claude), not an unattended run, because it needs the Tana desktop app and a model API key. Waiting on the product decisions below.
 
 **What:** an agent that reads natural-language notes from Tana day nodes and tags the ones that are tasks with the existing `#to-do` supertag, plus a due date when the note states one.
 
